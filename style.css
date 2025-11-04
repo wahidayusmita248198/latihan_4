@@ -1,0 +1,170 @@
+body {
+    font-family: "Open Sans", Helvetica, sans-serif;
+    background-color: rgb(250, 246, 246);
+}
+.container {
+    margin-top: 60px;
+    width: 360px;
+    border-radius: 20px;
+    border: 1px solid rgb(243, 238, 238);
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 40px;
+    padding-right: 40px;
+    padding-top: 25px;
+    background-color: #fff;
+
+}
+.atas{
+    text-align: center;
+    margin-bottom: 50px;
+}
+.h1 {
+    font-size: 25px;
+    margin-bottom: 30px;
+}
+.subjudul{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: -15px;
+    font-weight: 600;
+}
+.an{
+    color: black;
+    text-decoration: none;
+}
+.btn-google-aapple{
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+}
+.btn-ggl{
+    justify-content: center;
+    padding-left: 30px;
+    padding-right: 30px;
+    gap: 15px;
+    border-radius: 5px;
+    height: 35px;
+    border: 1px solid rgb(236, 230, 230);
+    color: black;
+    text-decoration: none;
+    text-align: center;
+    align-content: center;
+    font-size: 15px;
+    font-weight: 600;
+}
+.hgi-google{
+    width: 20px;
+    font-weight: bold;
+}
+.hgi-apple{
+    width: 20px;
+    font-weight: bold;
+}
+.btn-app{
+    justify-content: center;
+    padding-left: 30px;
+    padding-right: 30px;
+    gap: 15px;
+    border-radius: 5px;
+    height: 35px;
+    border: 1px solid rgb(236, 230, 230);
+    color: black;
+    text-decoration: none;
+    text-align: center;
+    align-content: center;
+    font-size: 15px;
+    font-weight: 600;
+}
+.garis{
+    text-align: center;
+    border-bottom: 1.5px solid rgb(211, 207, 207);
+    line-height: 1px;
+    margin: 20px 0;
+    font-size: 13px;
+    color: gray;
+    margin-bottom: 40px;
+    margin-top: 40px;
+}
+.garis span{
+    background: #fff;
+    padding: 0 10px;
+}
+.email{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 20px;
+    font-size: 15px;
+    line-height: 10px;
+}
+.email2{
+    border: 1px solid rgb(224, 222, 222);
+    border-radius: 5px;
+    height: 30px;
+    padding-left: 10px;
+}
+.password{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 10px;
+    position: relative;
+}
+.password2{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    font-size: 15px;
+}
+.pass{
+    color: rgb(54, 91, 252);
+    text-decoration: none;
+    font-weight: 600;
+}
+.pass2{
+    border: 1px solid rgb(224, 219, 219);
+    border-radius: 5px;
+    height: 30px;
+    padding-left: 10px;
+    margin-top: -10px;
+    line-height: 8px;
+}
+.password i{
+    font-size: 1.25rem;
+    position: absolute;
+    right: 10px;
+    top: 55%;
+    transform: translateY(-0%);
+    cursor: pointer;
+}
+.checkbox{
+    display: flex;
+    margin-top: 20px;
+    gap: 30px;
+}
+.remember{
+    font-size: 17px;
+    font-weight: 600;
+    margin-left: 3px;
+}
+.check{
+    width: 20px;
+    height: 17px;
+}
+.bawah{
+    margin-top: 20px;
+}
+.submit{
+    width: 100%;
+    background-color: #2b7efe;
+    border-radius: 5px;
+    border: none;
+    height: 40px;
+    color: white;
+    font-size: 16px;
+    line-height: 10px;
+    font-weight: 700;
+    margin-bottom: 35px;
+}
